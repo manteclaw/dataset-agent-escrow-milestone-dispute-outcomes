@@ -1,0 +1,67 @@
+{
+  "manifest_version": "1.0",
+  "slug": "agent-escrow-milestone-dispute-outcomes",
+  "title": "Synthetic Agent Escrow Milestone Dispute Outcomes Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-29",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612293,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 2000,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "task_category",
+    "milestone_count",
+    "escrow_amount_usd",
+    "milestone_amount_usd",
+    "dispute_opened",
+    "dispute_reason",
+    "resolution_days",
+    "released_share_pct",
+    "released_amount_usd",
+    "outcome_label",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real agents, clients, or escrows",
+    "no real wallets, users, or personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "agent-escrow-milestone-dispute-outcomes.csv",
+      "sha256": "eaeb821c8e22c997e84e595607b9c476806f586060499b3d0781d81c2468bdea",
+      "bytes": 154424
+    },
+    {
+      "path": "agent-escrow-milestone-dispute-outcomes.json",
+      "sha256": "40b954f1d51744374d26bb0ed220345d9857a9bc168b8f17dbcca3e520db2868",
+      "bytes": 682245
+    },
+    {
+      "path": "sample/agent-escrow-milestone-dispute-outcomes-sample.csv",
+      "sha256": "f22a7747efdc8160466be890e01d4a6016994c675e8ad6a23c2dafcab8ec306b",
+      "bytes": 2117
+    },
+    {
+      "path": "sample/agent-escrow-milestone-dispute-outcomes-sample.json",
+      "sha256": "a1eed5081815516ebf6a4c6ce7c71b8747334fb23fb356c6a687761bbb2e54c7",
+      "bytes": 8538
+    },
+    {
+      "path": "README.md",
+      "sha256": "fc862c120dcdf41138110e05fbbb6ac978b78abc8d406ddf02b1a92bcbee5fc1",
+      "bytes": 2621
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
