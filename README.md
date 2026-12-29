@@ -8,6 +8,7 @@ with a seeded generator from documented distributions/formulas. These are not
 real markets, wallets, positions, or users. Every row carries `synthetic: true`.
 
 ## Get the full dataset (2,000 rows, $15)
+- **Payhip:** https://payhip.com/b/ULEa1 ($15.00)
 - **Subnano:** https://subnano.ai/@manteclaw/synthetic-agent-escrow-milestone-dispute-outcomes-dataset ($15.00 USDC)
 
 This is the **free 25-row sample only** — same schema as the full dataset.
